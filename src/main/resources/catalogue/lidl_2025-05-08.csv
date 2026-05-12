@@ -1,0 +1,26 @@
+product_id,product_name,product_category,brand,package_quantity,package_unit,price,currency
+1,lapte zuzu,lactate,Zuzu,1,l,9.80,RON
+2,iaurt grecesc,lactate,Lidl,0.4,kg,11.60,RON
+5,ouă mărimea M,ouă,Lidl,10,buc,13.10,RON
+8,brânză telemea,lactate,Pilos,0.3,kg,12.90,RON
+11,pâine albă,panificație,Lidl,500,g,3.40,RON
+14,roșii cherry,legume și fructe,Lidl,250,g,6.90,RON
+17,piept pui,carne,Lidl,1,kg,28.90,RON
+20,spaghetti nr.5,paste făinoase,Barilla,500,g,5.70,RON
+21,zahăr tos,alimente de bază,Lidl,1,kg,4.30,RON
+24,apă plată,băuturi,Aqua Carpatica,2,l,5.10,RON
+26,banane,legume și fructe,Lidl,1,kg,6.00,RON
+28,ulei floarea-soarelui,alimente de bază,Bunica,1,l,9.30,RON
+31,biscuiți cu unt,gustări,Deluxe,0.2,kg,7.00,RON
+34,cafea măcinată,cafea,Davidoff,0.25,kg,22.60,RON
+37,detergent lichid,produse de menaj,Persil,2.5,l,49.50,RON
+40,șampon păr gras,îngrijire personală,Head & Shoulders,400,ml,17.90,RON
+43,hârtie igienică 3 straturi,produse de menaj,Zewa,10,role,18.80,RON
+46,piper negru măcinat,condimente,Kotanyi,50,g,6.05,RON
+49,vin alb demisec,băuturi,Jidvei,0.75,l,23.30,RON
+52,ciocolată neagră 70%,gustări,Fin Carre,100,g,3.80,RON
+55,cartofi albi,legume și fructe,Lidl,1,kg,3.00,RON
+57,ceapă galbenă,legume și fructe,Lidl,1,kg,2.80,RON
+64,mălai extra,alimente de bază,Pambac,1,kg,5.50,RON
+65,file somon,pește,Lidl,0.2,kg,25.00,RON
+66,cremă de brânză,lactate,Almette,0.15,kg,8.50,RON

@@ -1,0 +1,12 @@
+product_id,product_name,brand,package_quantity,package_unit,product_category,from
+_date,to_date,percentage_of_discount
+1,lapte zuzu,Zuzu,1,l,lactate,2025-05-01,2025-05-07,8
+10,brânză telemea,Proxi,0.3,kg,lactate,2025-05-01,2025-05-07,12
+19,piept pui,Avicola,1,kg,carne,2025-05-02,2025-05-08,10
+24,apă plată,Aqua Carpatica,2,l,băuturi,2025-05-03,2025-05-09,5
+36,cafea măcinată,Tchibo,0.25,kg,cafea,2025-05-04,2025-05-10,15
+39,detergent lichid,Dero,2.5,l,produse de menaj,2025-05-01,2025-05-07,20
+42,șampon păr gras,Schauma,400,ml,îngrijire personală,2025-05-02,2025-05-08,10
+54,ciocolată neagră 70%,Poiana,100,g,gustări,2025-05-03,2025-05-09,10
+7,ouă mărimea M,Din Ogradă,10,buc,ouă,2025-05-04,2025-05-10,6
+27,banane,Generic,1,kg,legume și fructe,2025-05-01,2025-05-07,7
